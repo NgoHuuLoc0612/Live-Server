@@ -1,6 +1,6 @@
 {
   "name": "@devtools/live-server",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Production-grade Live Server with HMR, ESM, CSS hot-swap, error overlay, and advanced dev features",
   "type": "module",
   "bin": {
